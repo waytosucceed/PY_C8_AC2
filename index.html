@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python-Activities</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+
+    <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Activity
+        👉🏽<a href="https://colab.research.google.com/drive/1zDCUaQ8A7FtDqwE3uJKqrFrx35Pkvy4i?usp=sharing" target="_blank" class="button">Open Template</a>
+    </p>
+    <main style="width: 80%;">
+        <section id="activity1">
+            <h2>Activity 1: Temperature Conversion</h2>
+            <p>
+                Write a program that helps to convert temperatures between Celsius, Fahrenheit, and Kelvin. It asks the user to choose the type of conversion, takes the temperature value as input, and then calculates the converted temperature using a function with appropriate formulas. 
+<br>
+<br><b>Step 1: Define the Function</b>
+ <br>Create a function named temp_convert() that will perform the temperature conversions.
+<br>
+<br><b>Step 2: Add Parameters to the Function</b>
+ <br>Inside the temp_convert() function, define two parameters:
+                </p>
+                <ul>
+                    <li>choice → to take the type of conversion (from 1 to 6)</li>
+                    <li>temp → to take the temperature value entered by the user</li>
+                </ul>
+                <p>
+                   <b>Step 3: Use Conditional Statements</b>
+ <br>Inside the function, use if-elif-else statements to check which conversion type the user selected and apply the correct formula.
+
+<br>
+<br><b>Step 4: Apply the Formulas</b>
+<br> Use the following formulas for each conversion type:
+<br>Choice | Conversion Type | Formula
+ <br>        1 | Celsius to Fahrenheit | (temp * 9/5) + 32
+ <br>        2 | Celsius to Kelvin | temp + 273.15
+ <br>        3 | Fahrenheit to Celsius | (temp - 32) * 5/9
+ <br>        4 | Fahrenheit to Kelvin | (temp - 32) * 5/9 + 273.15
+ <br>        5 | Kelvin to Celsius | temp - 273.15
+ <br>        6 | Kelvin to Fahrenheit | (temp - 273.15) * 9/5 + 32
+<br>If none of the choices match, print “Invalid choice”.
+<br>
+<br><b>Step 5: Return the Result</b>
+ <br>At the end of the function, return the variable converted_temp so that the result can be displayed in the main program.
+<br>
+<br><b>Step 6: Display Menu Options</b>
+ <br>In the main part of your program (outside the function), print the following menu for the user:
+<br>Enter 1 to convert from Celsius to Fahrenheit
+ <br>Enter 2 to convert from Celsius to Kelvin
+<br> Enter 3 to convert from Fahrenheit to Celsius
+<br> Enter 4 to convert from Fahrenheit to Kelvin
+<br> Enter 5 to convert from Kelvin to Celsius
+<br> Enter 6 to convert from Kelvin to Fahrenheit
+<br>
+<br><b>Step 7: Take User Inputs</b>
+ <br>Use the input() function to get: 
+                </p>
+
+                <ul>
+                    <li>The choice (1–6)</li>
+                    <li>The temperature to convert</li>
+                </ul>
+
+                <p>
+                    <b>Step 8: Call the Function</b>
+ <br>Call the temp_convert() function by passing choice and temp as arguments, and store the result in a variable.
+<br>
+<br><b>Step 9: Display the Converted Temperature</b>
+ <br>Print the final converted temperature value.
+                </p>
+            <button class="show-answer-btn" id="show-answer-btn1">Show Code</button>
+            <img src="./images/sc1.png" class="answer-img" id="answer-img1" alt="Temperature Conversion example" style=" max-width: 600px;">
+        </section>
+    
+        <section id="activity2">
+            <h2>Activity 2: Greatest Number</h2>
+            <p>
+                Write a program to find the largest of three numbers entered by the user. It should use a function to compare the numbers and return the maximum value.
+
+<br><br><b>Step 1: Define the Function</b>
+<br>Create a function named max_of_three() that will return the largest number among three inputs.
+<br>
+<br><b>Step 2: Add Parameters to the Function</b>
+<br>Inside the max_of_three() function, define three parameters:
+<br> a → first number
+<br> b → second number
+ <br>c → third number
+
+<br><b>Step 3: Use Conditional Statements</b>
+<br>Inside the function, use if-elif-else statements to check which number is the largest:
+            </p>
+<ul>
+    <li>If a >= b and a >= c, return a</li>
+    <li>Else if b >= a and b >= c, return b</li>
+    <li>Else, return c</li>
+</ul>
+<p>
+   <b>Step 4: Take User Inputs</b>
+<br>Ask the user to enter three numbers and convert them to float.
+<br>
+<br><b>Step 5: Call the Function</b>
+<br>Call the max_of_three() function by passing a, b, and c as arguments, and store the result in a variable max.
+<br>
+<br><b>Step 6: Display the Result</b>
+<br>Print the maximum number. 
+</p>
+
+            <button class="show-answer-btn" id="show-answer-btn2">Show Code</button>
+            <img src="./images/sc2.png" style="max-width: 600px;" class="answer-img" id="answer-img2" alt="Greatest Number example"  style=" max-width: 600px;">
+        </section>
+    </main>
+    
+
+    <button class="challenge-btn" onclick="window.location.href='challenges.html'">Challenges</button>
+
+    <script>
+        document.getElementById('show-answer-btn1').addEventListener('click', function() {
+            var img = document.getElementById('answer-img1');
+            if (img.style.display === 'none' || img.style.display === '') {
+                img.style.display = 'block';
+                this.textContent = 'Hide Answer';
+            } else {
+                img.style.display = 'none';
+                this.textContent = 'Show Answer';
+            }
+        });
+
+        document.getElementById('show-answer-btn2').addEventListener('click', function() {
+            var img = document.getElementById('answer-img2');
+            if (img.style.display === 'none' || img.style.display === '') {
+                img.style.display = 'block';
+                this.textContent = 'Hide Answer';
+            } else {
+                img.style.display = 'none';
+                this.textContent = 'Show Answer';
+            }
+        });
+    </script>
+
+</body>
+</html>

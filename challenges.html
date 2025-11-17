@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python - challenges</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+    main {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px; /* Space between items */
+  padding: 20px;
+}
+.challenge-btn{
+    display: block !important;
+    margin-left: 1.2rem;
+}
+.answer-img {
+            display: none; /* Initially hide the image */
+            width: 100%;
+            /* max-width: 380px; */
+        }
+    
+</style>
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+    <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Challenges
+        👉🏽<a href="https://colab.research.google.com/drive/1feeKEzUO15QDf95t4OOcZsVbJrEzHr5H?usp=sharing" target="_blank" class="button">Open Template</a>
+    </p>
+
+    <main style="display: flex; width: 80%; margin: auto;">
+        <section id="activity1" style="display: flex; flex-direction: column; align-items: center; width: 50%;">
+            <h2>Challenge Activity-1: Power Calculator</h2>
+            <p>
+                Write a program that calculates the power of a number using a recursive function. The user enters a base and an exponent, and the program calculates the result by repeatedly multiplying the base using recursion.
+<br><br><b>Step 1: Define the Function</b>
+<br> Create a function named power() that will calculate the power of a number recursively.
+<br><br><b>Step 2: Add Parameters to the Function</b>
+ <br>Inside the power() function, define two parameters:
+<br> base → the base number
+<br> exponent → the exponent value
+<br><br><b>Step 3: Implement the Base Case</b>
+<br> Inside the function, check if the exponent is 0. If yes, return 1, because any number raised to the power 0 is 1.
+<br><br><b>Step 4: Implement the Recursive Case</b>
+<br> If the exponent is not 0, return base * power(base, exponent - 1). This multiplies the base by the result of the function called with the exponent decreased by 1.
+<br><br><b>Step 5: Take User Inputs</b>
+<br> Ask the user to enter the base and exponent as integers.
+<br><br><b>Step 6: Call the Function</b>
+<br> Call the power() function by passing base and exponent as arguments, and store the result in a variable result.
+<br><br><b>Step 7: Display the Result</b>
+ <br>Print the final result.
+            </p>
+            <button class="show-answer-btn" id="show-answer-btn">Show Code</button>
+            <img src="./images/image22.png" class="answer-img" id="answer-img" alt="Power Calculator example">
+        </section>
+        
+    
+        <section id="activity2" style="display: flex; flex-direction: column; align-items: center; width: 50%;">
+            <h2>Challenge Activity-2: Leap Year or Not </h2>
+            <p>
+                Write a program that checks whether a given year is a leap year or not.
+<br> It asks the user to enter a year and uses a function to determine if the year satisfies the leap year rules.
+<br>
+<br><b>Step 1: Define the Function</b>
+ <br>Create a function named is_leap_year() that will check whether a year is a leap year.
+<br>
+<br><b>Step 2: Add Parameters to the Function</b>
+<br> Inside the function, define one parameter:
+<br> year → the year to be checked
+<br>
+<br><b>Step 3: Implement Leap Year Rules</b>
+<br> Inside the function, use the following rules:
+            </p>
+            <ul>
+                <li>If the year is divisible by 4 but not divisible by 100, it is a leap year.</li>
+                <li>If the year is divisible by 100, it is not a leap year, unless it is also divisible by 400.</li>
+            </ul>
+            <p>
+                Use an if-else statement to check these conditions and return either "is a leap year." or "is not a leap year."
+<br>
+<br><b>Step 4: Take User Input</b>
+<br> Ask the user to enter a year as an integer.
+<br>
+<br><b>Step 5: Call the Function</b>
+<br> Call is_leap_year(year) and store the returned value in a variable result.
+<br>
+<br><b>Step 6: Display the Result</b>
+<br> Print the result.
+            </p>
+            <button class="show-answer-btn" id="show-answer-btn2">Show Code</button>
+            <img src="./images/sc4.png" class="answer-img" id="answer-img2" alt="Time Converter example" style="width: 100%;">
+
+        </section>
+    </main>
+    
+    
+    <button class="goback" onclick="window.location.href='index.html'">Go Back</button>
+    <script>
+        document.getElementById('show-answer-btn').addEventListener('click', function() {
+            var img = document.getElementById('answer-img');
+            if (img.style.display === 'none' || img.style.display === '') {
+                img.style.display = 'block';
+                this.textContent = 'Hide Answer';
+            } else {
+                img.style.display = 'none';
+                this.textContent = 'Show Answer';
+            }
+        });
+        document.getElementById('show-answer-btn2').addEventListener('click', function() {
+            var img = document.getElementById('answer-img2');
+            if (img.style.display === 'none' || img.style.display === '') {
+                img.style.display = 'block';
+                this.textContent = 'Hide Answer';
+            } else {
+                img.style.display = 'none';
+                this.textContent = 'Show Answer';
+            }
+        });
+    </script>
+</body>
+</html>
